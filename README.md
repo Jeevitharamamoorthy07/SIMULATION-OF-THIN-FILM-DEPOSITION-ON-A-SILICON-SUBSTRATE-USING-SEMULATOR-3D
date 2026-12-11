@@ -53,10 +53,8 @@ Model a silicon wafer with a single deposited film. Use the same material and de
 Compare the input and measured thickness values. If the software measurement is not available, report the nominal process setting and mark measured thickness as 'Not available'. Explain how increasing deposited thickness changes the final geometry. Do not claim that the simulated film is experimentally deposited or that the simulation predicts material properties unless those analyses were explicitly performed.
 
 ## Output to be attached
-•	Screenshot of wafer setup and deposition-step parameters.
-•	3D viewer screenshot for each run.
-•	Cross-sectional screenshot showing the silicon substrate and deposited film.
-•	A short comparison of the three thickness settings.
+<img width="470" height="206" alt="image" src="https://github.com/user-attachments/assets/4d427d91-61aa-4c1d-9ed1-b1c5f43780d5" />
+
 
 ## Result
 A virtual thin-film deposition process was created and executed in SEMulator 3D. The resulting 3D structures were inspected and the effect of changing the nominal deposition thickness was documented.
